@@ -1,5 +1,5 @@
 Name:           ffmpeg
-Version:        8.1.2
+Version:        9.1.0
 Release:        1
 Summary:        FFmpeg video encoding and decoding library
 Url:            https://github.com/sailfishos/ffmpeg
@@ -179,6 +179,7 @@ rm -rf $RPM_BUILD_ROOT/%{_datadir}/%{name}/examples
 %{_includedir}/libavutil/file.h
 %{_includedir}/libavutil/film_grain_params.h
 %{_includedir}/libavutil/frame.h
+%{_includedir}/libavutil/gain_map.h
 %{_includedir}/libavutil/hash.h
 %{_includedir}/libavutil/hdr_dynamic_metadata.h
 %{_includedir}/libavutil/hdr_dynamic_vivid_metadata.h
@@ -219,6 +220,7 @@ rm -rf $RPM_BUILD_ROOT/%{_datadir}/%{name}/examples
 %{_includedir}/libavutil/pixfmt.h
 %{_includedir}/libavutil/random_seed.h
 %{_includedir}/libavutil/rational.h
+%{_includedir}/libavutil/raw_color_params.h
 %{_includedir}/libavutil/rc4.h
 %{_includedir}/libavutil/refstruct.h
 %{_includedir}/libavutil/replaygain.h
